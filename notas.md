@@ -1,4 +1,5 @@
-﻿# Notas - Unidad 3, Ejercicio 2
-He aprendidio a:
--Usar .gitignore para ignorar archivos temporales
-- Hacer commits con mensajes claros.
+# Notas - Unidad 3, Ejercicio 2
+He aprendido a:
+- Crear .gitignore
+- Usar commits y ramas
+
